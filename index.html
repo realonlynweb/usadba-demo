@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="page-type" content="place">
+  <meta name="page-kind" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#F6F2E9">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Гостевой дом «Усадьба» в Сочи, на Виноградной улице. Студии и отдельный коттедж, фотографии номеров, удобства и контакты.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Усадьба — гостевой дом в Сочи">
+  <meta property="og:description" content="Студии и отдельный коттедж в микрорайоне Новый Сочи.">
+  <meta property="og:image" content="assets/hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Усадьба — гостевой дом в Сочи</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="rooms.js"></script>
+  <script defer src="booking.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Усадьба — на главную"><img src="assets/logo-dark.svg" width="116" height="32" alt="усадьба."></a>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a><a href="#rooms">Номера</a><a href="#contact">Контакты</a>
+      </nav>
+      <a class="button button-small header-book" href="#booking">Бронирование <svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-intro" data-enter>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-mark"></span> Сочи / Гостевой дом</p>
+            <h1 id="hero-title">Отдых в своём<br><span>ритме.</span></h1>
+          </div>
+          <div class="hero-aside">
+            <p>Студии и отдельный коттедж в Новом Сочи. Возвращайтесь с прогулки по городу, чтобы провести вечер во дворе или приготовить ужин у себя.</p>
+            <a class="text-link hero-link" href="#about">Познакомиться с «Усадьбой» <svg class="icon arrow arrow-down" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></a>
+          </div>
+        </div>
+        <div class="frame hero-photo">
+          <img src="assets/hero.webp" srcset="assets/hero-small.webp 780w, assets/hero.webp 1600w" sizes="(max-width: 700px) 94vw, 91vw" width="1600" height="740" fetchpriority="high" alt="Крытая беседка во дворе гостевого дома «Усадьба»">
+        </div>
+        <div id="booking" class="booking-strip">
+          <form id="search-form" class="search-form" aria-label="Поиск номера">
+            <div class="search-field"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#calendar"></use></svg><label>Заезд<span class="date-control"><input name="arrival" type="date" required><span class="date-display" aria-hidden="true"></span></span></label></div>
+            <div class="search-field"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#calendar"></use></svg><label>Выезд<span class="date-control"><input name="departure" type="date" required><span class="date-display" aria-hidden="true"></span></span></label></div>
+            <div class="search-field guests-field"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#user"></use></svg><label>Гости<select name="guests"><option value="1">1 гость</option><option value="2">2 гостя</option><option value="3">3 гостя</option></select></label></div>
+            <button type="submit" class="button">Найти номер <svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></button>
+          </form>
+          <p class="form-error" id="search-error" role="status" hidden></p>
+        </div>
+      </div>
+    </section>
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-mark"></span> О нас</p>
+          <h2 id="about-title">Место, где хочется остаться</h2>
+          <p>«Усадьба» находится на Виноградной улице в Центральном районе Сочи. Днём можно отправиться на пляж «Альбатрос» или в парк «Ривьера», а вечером собраться у мангала во дворе.</p>
+          <a class="rating" href="https://2gis.ru/sochi/firm/70000001090486464/tab/reviews" target="_blank" rel="noopener">
+            <span class="rating-value">5,0 <svg class="icon rating-star" aria-hidden="true"><use href="assets/icons.svg#star"></use></svg></span><span>24 оценки в 2ГИС <svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></span>
+          </a>
+        </div>
+        <div class="about-photos" data-reveal>
+          <div class="frame about-main"><img src="assets/about.webp" width="960" height="700" loading="lazy" alt="Интерьер студии гостевого дома «Усадьба»"></div>
+          <div class="frame about-detail"><img src="assets/detail.webp" width="540" height="640" loading="lazy" alt="Деталь интерьера гостевого дома «Усадьба»"></div>
+        </div>
+      </div>
+    </section>
+    <section class="rooms section" id="rooms" aria-labelledby="rooms-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div><p class="eyebrow"><span class="eyebrow-mark"></span> Номера</p><h2 id="rooms-title" tabindex="-1">Выберите свой номер</h2></div>
+          <p>Семь вариантов размещения. Цены и доступность в каталоге демонстрационные.</p>
+        </div>
+        <div class="rooms-toolbar">
+          <div class="filters" role="group" aria-label="Фильтр по доступности">
+            <button type="button" data-filter="all" aria-pressed="true">Все номера</button>
+            <button type="button" data-filter="free" aria-pressed="false">Свободные</button>
+            <button type="button" data-filter="booked" aria-pressed="false">Забронированные</button>
+          </div>
+          <p class="results" id="results" aria-live="polite"></p>
+        </div>
+        <div id="room-grid" class="room-grid"></div>
+        <noscript><p>Для подбора номеров включите JavaScript в браузере.</p></noscript>
+      </div>
+    </section>
+    <section class="amenities section" aria-labelledby="amenities-title">
+      <div class="wrap amenities-grid">
+        <div class="frame amenities-photo" data-reveal><img src="assets/amenities.webp" width="920" height="840" loading="lazy" alt="Территория гостевого дома «Усадьба», Сочи"></div>
+        <div class="amenities-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-mark"></span> Удобства</p>
+          <h2 id="amenities-title">Во дворе и в номерах</h2>
+          <ul class="amenities-list">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pool"></use></svg> Открытый бассейн</li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#grill"></use></svg> Беседка и мангал</li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#wifi"></use></svg> Wi-Fi</li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#car"></use></svg> Парковка</li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#air"></use></svg> Кондиционеры в номерах</li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#case"></use></svg> Платный трансфер</li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pet"></use></svg> Можно с животными</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div data-reveal>
+          <p class="eyebrow"><span class="eyebrow-mark"></span> Контакты</p>
+          <h2 id="contact-title">Виноградная,<br>126/1</h2>
+          <address>Сочи, микрорайон Новый Сочи<br><a class="phone" href="tel:+79180025763">+7 (918) 002-57-63</a></address>
+          <div class="contact-actions">
+            <a class="button button-light" href="https://2gis.ru/sochi/directions/points/%7C39.719228%2C43.614541%3B70000001090486464" target="_blank" rel="noopener">Построить маршрут <svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></a>
+            <a class="button button-outline" href="tel:+79180025763">Позвонить в «Усадьбу»</a>
+          </div>
+          <nav class="contact-links" aria-label="Связь с гостевым домом">
+            <a href="https://t.me/+79180025763" target="_blank" rel="noopener">Telegram</a>
+            <a href="https://wa.me/79180025763" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://max.ru/u/f9LHodD0cOJYRM-KuMcJLVKscg4P-IDTqd6L1heIxKxrLjC7FlH6-9VL3Qo" target="_blank" rel="noopener">MAX</a>
+            <a href="https://vk.ru/id170141377" target="_blank" rel="noopener">ВКонтакте</a>
+            <a href="https://2gis.ru/sochi/firm/70000001090486464" target="_blank" rel="noopener">2ГИС</a>
+          </nav>
+        </div>
+        <a class="frame contact-photo" href="https://2gis.ru/sochi/firm/70000001090486464" target="_blank" rel="noopener" aria-label="Открыть расположение «Усадьбы» в 2ГИС" data-reveal><img src="assets/contact.webp" width="850" height="690" loading="lazy" alt="Вид на Сочи с территории гостевого дома «Усадьба»"></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner">
+    <a class="brand" href="#top" aria-label="Усадьба — в начало страницы"><img src="assets/logo-light.svg" width="116" height="32" alt="усадьба."></a>
+    <p>Демоверсия · Фото <a href="https://otello.ru/hotel/70000001090486464" target="_blank" rel="noopener">Отелло</a></p>
+    <a class="text-link" href="#booking">К бронированию <svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></a>
+  </div></footer>
+  <dialog class="room-dialog" id="room-dialog" aria-labelledby="room-title">
+    <div class="dialog-body">
+      <header class="dialog-header"><div class="wrap dialog-nav">
+        <button type="button" class="back-link" data-close-room autofocus><svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#left"></use></svg> К номерам</button>
+        <img src="assets/logo-dark.svg" width="116" height="32" alt="усадьба.">
+        <button type="button" class="icon-button close-room" data-close-room aria-label="Закрыть описание номера"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+      </div></header>
+      <div class="wrap room-detail">
+        <h2 id="room-title"></h2>
+        <p id="room-meta" class="room-meta"></p>
+        <div id="room-gallery" class="room-gallery"></div>
+        <div class="room-info-grid">
+          <div class="room-info">
+            <h3>О номере</h3><p id="room-description"></p>
+            <h3>Удобства</h3><ul id="room-amenities" class="room-amenities"></ul>
+          </div>
+          <aside class="booking-card" aria-label="Расчёт бронирования">
+            <div class="booking-card-top"><p id="room-rate"></p><span id="detail-status"></span></div>
+            <form id="detail-form">
+              <div class="detail-fields">
+                <label>Заезд<input name="arrival" type="date" required></label>
+                <label>Выезд<input name="departure" type="date" required></label>
+                <label>Гости<select name="guests"><option value="1">1 гость</option><option value="2">2 гостя</option><option value="3">3 гостя</option></select></label>
+              </div>
+              <p class="form-error" id="detail-error" role="status" hidden></p>
+              <div class="total"><span id="night-count"></span><strong id="grand-total"></strong></div>
+              <button class="button" id="book-detail" type="submit">Забронировать <svg class="icon arrow" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></button>
+              <p class="demo-note">Демо. Цена и доступность условные.</p>
+            </form>
+          </aside>
+        </div>
+      </div>
+      <div class="mobile-booking"><div><strong id="mobile-total"></strong><small>Демо</small></div><button class="button" type="button" id="book-mobile"></button></div>
+    </div>
+  </dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Фотогалерея номера">
+    <div class="lightbox-controls"><span id="gallery-count" aria-live="polite"></span><button type="button" class="icon-button" id="gallery-close" aria-label="Закрыть фотографии"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button></div>
+    <div class="lightbox-stage"><button type="button" class="icon-button" id="gallery-prev" aria-label="Предыдущая фотография"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#left"></use></svg></button><img id="gallery-image" alt=""><button type="button" class="icon-button" id="gallery-next" aria-label="Следующая фотография"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#right"></use></svg></button></div>
+  </dialog>
+  <dialog class="confirmation" id="confirmation" aria-labelledby="confirmation-title">
+    <div class="confirmation-inner"><h2 id="confirmation-title">Демо-бронирование</h2><p id="confirmation-summary"></p><p>Расчёт готов. Это демонстрация — заявка не отправлена, оплата не требуется.</p><form method="dialog"><button class="button" autofocus>Готово</button></form></div>
+  </dialog>
+</body>
+</html>
