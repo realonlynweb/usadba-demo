@@ -265,8 +265,7 @@ dialog::backdrop { background: #191e19a8; }
 .arrow-down { transform: rotate(90deg); }
 .rating > span > .arrow { width: 13px; height: 13px; }
 .room-card-bottom button .arrow { margin-left: 4px; color: #855039; }
-.date-control { display: block; position: relative; }
-.date-display { position: absolute; inset: 0 22px 0 0; display: flex; align-items: center; pointer-events: none; color: var(--ink); font-size: .97rem; font-weight: 600; white-space: nowrap; overflow: hidden; }
-.date-control:has(.date-display:not(:empty)) input:not(:focus)::-webkit-datetime-edit { opacity: 0; }
-.date-control:focus-within .date-display { visibility: hidden; }
-@media (max-width: 680px) { .date-display { font-size: .87rem; } }
+/* Use the browser's native date rendering consistently (including Firefox). */
+.date-control { display: block; min-width: 0; }
+.date-display { display: none; }
+.date-control input[type="date"] { min-width: 0; max-width: 100%; }
